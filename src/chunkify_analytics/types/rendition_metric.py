@@ -9,11 +9,14 @@ __all__ = ["RenditionMetric"]
 
 class RenditionMetric(BaseModel):
     """
-    One rendition identified by its dimensions, codec, declared bitrate and frame rate.
+    One rendition identified by its dimensions, codec, declared bitrate and frame rate, or a Chunkify preview identified without its bitrate.
     """
 
     bitrate_bps: Optional[float] = None
-    """Declared rendition bitrate in bits per second, not measured network throughput."""
+    """Declared rendition bitrate in bits per second, not measured network throughput.
+
+    Preview rows report the bitrate averaged over their playing time.
+    """
 
     codec: Optional[str] = None
     """Reported codec; null when unknown."""
@@ -31,6 +34,12 @@ class RenditionMetric(BaseModel):
     """
     Share of all measured rendition playing time, including rows outside the
     returned limit.
+    """
+
+    preview: bool
+    """
+    True for playing time on the Chunkify preview served while the selected
+    rendition was still being encoded.
     """
 
     views: int

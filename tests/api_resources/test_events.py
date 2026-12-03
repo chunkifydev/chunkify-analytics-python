@@ -188,6 +188,7 @@ class TestEvents:
                         "height": 0,
                         "playing_time_ms": 0,
                         "width": 0,
+                        "preview": True,
                     }
                 ],
                 "rendition_switch_count": None,
@@ -579,6 +580,7 @@ class TestAsyncEvents:
                         "height": 0,
                         "playing_time_ms": 0,
                         "width": 0,
+                        "preview": True,
                     }
                 ],
                 "rendition_switch_count": None,

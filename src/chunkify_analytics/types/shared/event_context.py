@@ -92,16 +92,18 @@ class EventContext(BaseModel):
     """
 
     page_origin: Optional[str] = None
-    """Current document HTTP(S) origin, without credentials.
+    """HTTP(S) origin of the page the viewer sees, without credentials.
 
-    Null when unavailable or longer than 2048 characters.
+    In an iframe, such as an embed, this is the top-level page. Null when
+    unavailable or longer than 2048 characters.
     """
 
     page_path: Optional[str] = None
-    """Current document pathname, without query parameters or fragment.
+    """Pathname of the page the viewer sees, without query parameters or fragment.
 
-    Null when unavailable or longer than 2048 characters. Paths may contain
-    application-defined identifiers.
+    Null when unavailable, longer than 2048 characters, or when the top-level page
+    of an iframe is on another site. Paths may contain application-defined
+    identifiers.
     """
 
     pixel_ratio: Union[str, float, bool, None] = None

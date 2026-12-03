@@ -20,3 +20,9 @@ class RenditionPlayingTime(TypedDict, total=False):
     playing_time_ms: Required[float]
 
     width: Required[Optional[float]]
+
+    preview: bool
+    """
+    True when Chunkify served its preview because the selected rendition was still
+    being encoded. The other fields then describe the preview. Omitted otherwise.
+    """

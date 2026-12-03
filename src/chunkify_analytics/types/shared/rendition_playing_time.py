@@ -19,3 +19,9 @@ class RenditionPlayingTime(BaseModel):
     playing_time_ms: float
 
     width: Optional[float] = None
+
+    preview: Optional[bool] = None
+    """
+    True when Chunkify served its preview because the selected rendition was still
+    being encoded. The other fields then describe the preview. Omitted otherwise.
+    """

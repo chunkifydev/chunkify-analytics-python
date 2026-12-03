@@ -85,9 +85,11 @@ class RenditionsResource(SyncAPIResource):
         limit bounds returned rows only, while totals and average cover every matching
         rendition. Average bitrate is sum(bitrate_bps \\** playing_time_ms) divided by
         playing time with a known bitrate. Dimensions, codec, bitrate and frame rate
-        together identify a rendition. Views can contribute to several renditions and
-        must not be summed. No cursor, group_by, sort_by or order. Export
-        resource=renditions includes all matching rows.
+        together identify a rendition. Playing time on a Chunkify preview served in
+        place of an encoding rendition forms separate preview rows that are not split by
+        bitrate. Views can contribute to several renditions and must not be summed. No
+        cursor, group_by, sort_by or order. Export resource=renditions includes all
+        matching rows.
 
         Args:
           browser_name: Exact browser name, such as Chrome. Missing values do not match.
@@ -258,9 +260,11 @@ class AsyncRenditionsResource(AsyncAPIResource):
         limit bounds returned rows only, while totals and average cover every matching
         rendition. Average bitrate is sum(bitrate_bps \\** playing_time_ms) divided by
         playing time with a known bitrate. Dimensions, codec, bitrate and frame rate
-        together identify a rendition. Views can contribute to several renditions and
-        must not be summed. No cursor, group_by, sort_by or order. Export
-        resource=renditions includes all matching rows.
+        together identify a rendition. Playing time on a Chunkify preview served in
+        place of an encoding rendition forms separate preview rows that are not split by
+        bitrate. Views can contribute to several renditions and must not be summed. No
+        cursor, group_by, sort_by or order. Export resource=renditions includes all
+        matching rows.
 
         Args:
           browser_name: Exact browser name, such as Chrome. Missing values do not match.

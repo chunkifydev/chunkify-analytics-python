@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.1](https://github.com/chunkifydev/chunkify-analytics-python/compare/v0.10.0...v0.10.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **api:** regenerate analytics SDKs ([57b636e](https://github.com/chunkifydev/chunkify-analytics-python/commit/57b636e70aeb75fdcc46419c628eaa07928702e1))
+
 ## [0.10.0](https://github.com/chunkifydev/chunkify-analytics-python/compare/v0.9.0...v0.10.0) (2026-11-24)
 
 
